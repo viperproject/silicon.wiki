@@ -4,9 +4,9 @@ The benchmarks were performed due to Silicon's bad performance on examples gener
 
 # Document outline #
 
-1. [Overview](#markdown-header-overview)
-2. [Results](#markdown-header-results)
-3. [Interpretation](#markdown-header-observations-and-interpretation)
+1. [Overview](#overview)
+2. [Results](#results)
+3. [Interpretation](#observations-and-interpretation)
 
 # Overview #
 
