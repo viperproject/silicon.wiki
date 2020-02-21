@@ -6,7 +6,7 @@ The benchmarks were performed due to Silicon's bad performance on examples gener
 
 1. [Overview](#overview)
 2. [Results](#results)
-3. [Interpretation](#observations-and-interpretation)
+3. [Observations and Interpretation](#observations-and-interpretation)
 
 # Overview #
 
