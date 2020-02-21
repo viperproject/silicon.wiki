@@ -1,3 +1,3 @@
-* [Getting started](Getting_Started)
-* [Command-line options](Command_Line_Options)
+* [Getting_started](Getting Started)
+* [Command-line options](Command-line Options)
 * [Benchmarks](Benchmarks)
