@@ -1,7 +1,0 @@
-* Silicon has various and mostly experimental command-line options. Run Silicon with `--help` for details.
-
-* Depending on the used shell (e.g. Windows CMD, bash, ...), passing arguments to `--z3Args` and `--z3ConfigArgs` can be tricky because of the mandatory quotation marks (`"`) that must surround the argument.
-
-  * Windows CMD: try `--z3Args "\"-smt2 -t:500\""`, or `--z3ConfigArgs "\"smt.macro_finder=true smt.arith.nl.gb=false\""`
-
-  * Sbt console: try `--z3Args "\\\"-smt2 -t:500\\\""`, or `--z3ConfigArgs "\\\"smt.macro_finder=true smt.arith.nl.gb=false\\\""`
