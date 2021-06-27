@@ -1,7 +1,8 @@
 **Changelog:**
 
+- 27.06.2021: Java 11 works, as might newer versions; Z3 4.8.6 is known to work
 - 03.01.2020: Removed outdated "Development" section; Minor updates of remaining text
-- 28.09.2015: The latest Sbt version (0.13.9) seems to work with Java 8
+- ~~28.09.2015: The latest Sbt version (0.13.9) seems to work with Java 8~~
 - ~~Currently (4.3.2015),  Sbt still requires **Java 7**, it is not yet compatible with Java 8.~~
 
 
@@ -10,7 +11,7 @@
 General instructions (instructions for Linux can be found [here](https://bitbucket.org/viperproject/viper-linux-dev/)):
 
 1. Check out the Silver & Silicon projects
-1. Download and install Z3 4.3.6 (https://github.com/Z3Prover/z3). 
+1. Download and install Z3 4.8.6 (https://github.com/Z3Prover/z3). 
 1. Per default, Silicon assumes that Z3 (`z3` or `z3.exe`) is in the path. If the environment variable `Z3_EXE` is set, then Silicon will use the executable that it points to. As a third option, you can also specify the Z3 executable by passing `--z3Exe <path/to/z3>` as a command line option to Silicon.
 1. Download Sbt (http://www.scala-sbt.org/), the build tool used to build Silicon and Silver. Installing Sbt simply means that there will be a script (`sbt.bat` on Windows) in your path that starts a JVM with the Sbt launcher (`sbt-launch.jar`) in its classpath.
 1. Quite a bit of memory in required to run and compile Silver and Silicon. Have a look at the script that launches Sbt (e.g., `sbt.bat`) and ensure that the Java options are such that the JVM's maximal heap size is at least 2GiB (`-Xmx2048m`), and that the maximal stack size is at least 16MiB (`-Xss16m`).
