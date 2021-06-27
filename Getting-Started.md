@@ -31,6 +31,10 @@ Tests are run using Sbt's support for testing frameworks (Silicon currently uses
 
 If you want to pass arguments to Silicon when running tests via sbt, you **must** use `testOnly` (`test` does not support additional arguments). For example, if you want to increase the verbosity of Silicon's output, run `testOnly -- -n arithmetic.sil -Dsilicon:logLevel=debug`. The `-D` syntax is defined by ScalaTest, the prefix `silicon:` marks options that will be forwarded to Silicon, and `logLevel=debug` is passed to Silicon as `--logLevel debug`, which is the option format expected by Silicon.
 
+For example, here is how you run Silicon on the default test suite, but with a timeout of 180s:
+
+    testOnly viper.silicon.tests.SiliconTests -- -Dsilicon:timeout=180
+
 Since Silicon depends on Silver, its testing scope consists of all Silver files that are in `Silver:src/test/resources` or in `Silicon:src/test/resources`. Per default, **none** of the tests in the scope are used. Only those located in subdirectories that are mentioned in [SiliconTests.scala](https://github.com/viperproject/silicon/tree/master/src/test/scala/SiliconTests.scala) are considered.
 
 Currently, nearly all test files are located in Silver's repository, that is, at `Silver:src/test/resources`. This is, because they are (or at least, should be) handleable by all Silver verifiers (or in general, all Silver tools). Thus, if you want to add a test case, the Silver repository is usually the right place it. This also holds for tests that illustrate a bug or another issue of Silicon! Ultimately, they should work in other verifiers as well. Silicon issues are currently located at `Silver:src/test/resources/all/issues/silicon`. Only if your test case is **really** Silicon-specific, for example, because it uses an extension of Silver that is specific to Silicon, or ... well, actually, there probably isn't a single good reason for adding tests to Silicon's repository.
