@@ -10,6 +10,10 @@
 
 ## Sbt
 
+* Run only tests with specific tags, e.g. `testOnly -- -n functions`
+
+* Run only a specific test suite, e.g. `testOnly *SiliconTestsMoreCompleteExhale`
+
 * Pass Silicon-specific options:
   * E.g. `testOnly -- -n arithmetic.vpr -Dsilicon:logLevel=debug` to run certain tests with specific options
   * E.g. `testOnly -- -Dsilicon:logLevel=debug` to run all tests with specific options
